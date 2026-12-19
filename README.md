@@ -111,7 +111,7 @@ Through this project, I learned:
 
 This is a beginner educational project using a small illustrative dataset. Its predictions are not validated against real-world salary data and should not be used for employment or compensation decisions.
 
-👨‍💻 Author
+👨‍💻 Author Prateek Vats
 
 Developed as a beginner Machine Learning project to gain practical experience in Data Science and model deployment.
 
@@ -120,3 +120,7 @@ Project: Salary Prediction Using Machine Learning
 Category: Supervised Machine Learning – Regression
 
 Status: Completed – Beginner Version
+
+#Project Screenshot
+![Salary Dashboard](screenshots/salary-dashboard.png)
+
